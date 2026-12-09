@@ -1,0 +1,11 @@
+[pre] letto 88234 archi, vertici (max id + 1) = 4039
+[pre] dopo dedup + self-loop removal: 88234 archi
+[stats] vertici = 4039 | archi non orientati = 88234 | archi orientati = 88234
+[time] preprocessing: 0.0295 s
+[check] brute-force: 1612010 triangol
+[result] seq merge-path: 1612010 triangol (0.0139 s)
+[info] OpenMP max threads = 8, chunk = 50
+[threads=1] merge_static=1612010 (0.0144s) | merge_dynamic=1612010 (0.0144s) | binary_static=1612010 (0.0402s) | binary_dynamic=1612010 (0.0437s)
+[threads=2] merge_static=1612010 (0.0076s) | merge_dynamic=1612010 (0.0073s) | binary_static=1612010 (0.0205s) | binary_dynamic=1612010 (0.0222s)
+[threads=4] merge_static=1612010 (0.0039s) | merge_dynamic=1612010 (0.0037s) | binary_static=1612010 (0.0103s) | binary_dynamic=1612010 (0.0114s)
+[threads=8] merge_static=1612010 (0.0024s) | merge_dynamic=1612010 (0.0021s) | binary_static=1612010 (0.0059s) | binary_dynamic=1612010 (0.0066s)

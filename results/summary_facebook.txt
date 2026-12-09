@@ -1,0 +1,17 @@
+config             threads     median_s        p90_s    triangles
+merge_static             1     0.014442     0.014460      1612010
+merge_static             2     0.007553     0.007575      1612010
+merge_static             4     0.003874     0.003911      1612010
+merge_static             8     0.002326     0.002356      1612010
+merge_dynamic            1     0.014437     0.014450      1612010
+merge_dynamic            2     0.007266     0.007285      1612010
+merge_dynamic            4     0.003694     0.003720      1612010
+merge_dynamic            8     0.002092     0.002101      1612010
+binary_static            1     0.040008     0.040116      1612010
+binary_static            2     0.020514     0.020596      1612010
+binary_static            4     0.010341     0.010388      1612010
+binary_static            8     0.006009     0.006044      1612010
+binary_dynamic           1     0.043805     0.043874      1612010
+binary_dynamic           2     0.022133     0.022161      1612010
+binary_dynamic           4     0.011305     0.011368      1612010
+binary_dynamic           8     0.006583     0.006597      1612010

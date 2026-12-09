@@ -1,0 +1,5 @@
+threads,merge_static_time_s,merge_static_triangles,merge_dynamic_time_s,merge_dynamic_triangles,binary_static_time_s,binary_static_triangles,binary_dynamic_time_s,binary_dynamic_triangles
+1,0.001234,28339,0.001160,28339,0.001721,28339,0.001871,28339
+2,0.000730,28339,0.000601,28339,0.000903,28339,0.001012,28339
+4,0.000504,28339,0.000391,28339,0.000521,28339,0.000600,28339
+8,0.004128,28339,0.031653,28339,0.004162,28339,0.003196,28339

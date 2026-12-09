@@ -1,0 +1,11 @@
+[pre] letto 186936 archi, vertici (max id + 1) = 108300
+[pre] dopo dedup + self-loop removal: 93439 archi
+[stats] vertici = 108300 | archi non orientati = 93439 | archi orientati = 93439
+[time] preprocessing: 0.1340 s
+[check] brute-force saltato (graph too big)
+[result] seq merge-path: 173361 triangol (0.0050 s)
+[info] OpenMP max threads = 8, chunk = 50
+[threads=1] merge_static=173361 (0.0050s) | merge_dynamic=173361 (0.0049s) | binary_static=173361 (0.0079s) | binary_dynamic=173361 (0.0089s)
+[threads=2] merge_static=173361 (0.0029s) | merge_dynamic=173361 (0.0027s) | binary_static=173361 (0.0050s) | binary_dynamic=173361 (0.0065s)
+[threads=4] merge_static=173361 (0.0107s) | merge_dynamic=173361 (0.0019s) | binary_static=173361 (0.0020s) | binary_dynamic=173361 (0.0024s)
+[threads=8] merge_static=173361 (0.0049s) | merge_dynamic=173361 (0.0101s) | binary_static=173361 (0.0822s) | binary_dynamic=173361 (0.0055s)
